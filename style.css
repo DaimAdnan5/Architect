@@ -1,0 +1,276 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body, html{
+    overflow-x: hidden;
+}
+p , h1 , a {
+    font-family: Verdana, sans-serif !important;
+
+}
+.navbar{
+    background-color: #FFFFFF;
+    padding: 16px 50px 16px 50px;
+    top: 0;
+    position: fixed;
+    width: 100%;
+    height: 50px;
+    z-index: 1000;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.logo_left{
+    float: left;
+}
+.nav_links{
+    float:right
+}
+.nav_links a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    letter-spacing: 4px;
+    display: inline-block;
+    padding: 0px 16px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+.logo_left a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.nav-link{
+    padding: 0;
+}
+.nav_links a:hover,
+.nav-link a:hover{
+    color: #000000;
+    background-color: #D9D9D9;
+    text-decoration: none;
+}
+.header{
+    background-image: url('./assets/architect.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+    margin-left: 50px;
+    margin-right: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.centered{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.boxed{
+    background-color: rgba(36, 34, 34, 0.85);
+    color: #FFFFFF;
+    padding: 10px 14px;
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+.centered p{
+    color: #FFFFFF;
+    font-size: 36px;
+    letter-spacing: 6px;
+}
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.project-card{
+    position: relative;
+    overflow: hidden;
+    background: #f6f6f6;
+}
+.project-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+.project-card:hover img{
+    transform: scale(1.06);
+}
+.project-label{
+    position: absolute;
+    width: 45%;
+    top: 0px;
+    left: 0px;
+    background: rgba(0,0,0,0.9);
+    color: #fff;
+    padding: 6px 10px;
+    font-size: 20px;
+    border-radius: 2px;
+}
+.projects{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 40px;
+}
+.projects h2{
+    font-size: 28px;
+    letter-spacing: 4px;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 40px;
+}
+.about_text{
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.about_texts{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.team-card{
+    background: #fff;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.team-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.team-card h3{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+
+.team-card .role{
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.team-card .bio{
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 16px;
+    padding: 0;
+    flex-grow: 1;
+}
+
+.contact-btn{
+    background-color: #f0f0f0;
+    border: 1px solid #ffffff;
+    padding: 10px 24px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    letter-spacing: 0.5px;
+    margin: 0;
+    font-family: Verdana, sans-serif !important;
+}
+
+.contact-btn:hover{
+    background-color: #000;
+    color: #fff;
+}
+.contact_form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 40px;
+}
+.contact_form h2{
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+.contact_form p{
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+.contact_form form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.contact_form input,
+.contact_form textarea{
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 12px 10px;
+    font-size: 16px;
+    font-family: Verdana, sans-serif !important;
+    outline: none;
+}
+.contact_form button{
+    align-self: flex-start;
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 12px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+.contact_form button:hover{
+    background: #333;
+}
+.map_image{
+    width: calc(100% - 100px);
+    height: 800px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    margin-left: 50px;
+    margin-right: 50px;
+    display: block;
+}
+.map_image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.footer{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+    width: 100%;
+}
+hr{
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
